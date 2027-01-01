@@ -15,7 +15,7 @@
     "@blocksuite/affine-inline-footnote": "workspace:*",
     "@blocksuite/affine-inline-latex": "workspace:*",
     "@blocksuite/affine-inline-link": "workspace:*",
-    "@blocksuite/affine-inline-mention": "workspace:*",
+    "@blocksuite/affine-inline-mention": "0.21.0",
     "@blocksuite/affine-inline-reference": "workspace:*",
     "@blocksuite/affine-model": "workspace:*",
     "@blocksuite/affine-rich-text": "workspace:*",
